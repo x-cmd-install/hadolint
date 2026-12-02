@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Fuzzing** (0/10) — project is not fuzzed
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,556 · **Forks**: 518 · **Open issues**: 698 · **Contributors**: 140
+- **Stars**: 12,563 · **Forks**: 518 · **Open issues**: 698 · **Contributors**: 140
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 487 · **Open PRs**: 22 · **Closed issues**: 520 · **Open issues**: 178 · **Commits**: 1442
+- **Releases**: 83 · **Merged PRs**: 487 · **Open PRs**: 23 · **Closed issues**: 520 · **Open issues**: 178 · **Commits**: 1442
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 9 | 0 | 4 | 0 |
-| last60d | 2026-10-01 | 0 | 11 | 14 | 0 | 6 | 14 |
-| 90d | 2026-09-01 | 0 | 12 | 16 | 2 | 7 | 15 |
-| last180d | 2026-06-03 | 2 | 38 | 17 | 13 | 14 | 67 |
-| 360d | 2025-12-05 | 2 | 69 | 20 | 22 | 18 | 118 |
-| last720d | 2024-12-10 | 4 | 94 | 22 | 54 | 35 | 302 |
+| 30d | 2026-11-02 | 0 | 0 | 10 | 0 | 4 | 0 |
+| last60d | 2026-10-03 | 0 | 11 | 15 | 0 | 6 | 14 |
+| 90d | 2026-09-03 | 0 | 12 | 17 | 2 | 7 | 15 |
+| last180d | 2026-06-05 | 2 | 38 | 18 | 12 | 14 | 67 |
+| 360d | 2025-12-07 | 2 | 69 | 21 | 22 | 18 | 118 |
+| last720d | 2024-12-12 | 4 | 94 | 23 | 53 | 35 | 302 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for hadolint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T06:48:45Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T20:35:19Z._
