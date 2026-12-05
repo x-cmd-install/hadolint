@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 11 | 0 | 4 | 0 |
-| last60d | 2026-10-05 | 0 | 11 | 16 | 0 | 6 | 14 |
-| 90d | 2026-09-05 | 0 | 11 | 18 | 0 | 7 | 15 |
-| last180d | 2026-06-07 | 2 | 38 | 19 | 12 | 13 | 67 |
-| 360d | 2025-12-09 | 2 | 69 | 22 | 22 | 18 | 118 |
-| last720d | 2024-12-14 | 4 | 94 | 24 | 53 | 35 | 302 |
+| 30d | 2026-11-05 | 0 | 0 | 11 | 0 | 4 | 0 |
+| last60d | 2026-10-06 | 0 | 11 | 16 | 0 | 6 | 14 |
+| 90d | 2026-09-06 | 0 | 11 | 18 | 0 | 7 | 15 |
+| last180d | 2026-06-08 | 2 | 37 | 19 | 12 | 13 | 67 |
+| 360d | 2025-12-10 | 2 | 69 | 22 | 21 | 18 | 118 |
+| last720d | 2024-12-15 | 4 | 94 | 24 | 53 | 35 | 302 |
 
 ## Release assets
 
@@ -75,16 +75,6 @@ Lowest-scoring checks:
 | [hadolint-macos-x86_64](https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-macos-x86_64) | 22.3 MiB | `native/darwin/x64` |
 | [hadolint-windows-x86_64.exe](https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-windows-x86_64.exe) | 81.4 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **35** distros on [repology.org](https://repology.org/project/hadolint). **14** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.15.1` | ✅ latest |
-| Fedora rawhide | `2.15.1` | ✅ latest |
-| Nix unstable | `2.15.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for hadolint lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hadolint` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -94,4 +84,4 @@ Install metadata for hadolint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:10:05Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T06:33:36Z._
