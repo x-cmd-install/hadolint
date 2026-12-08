@@ -14,14 +14,14 @@ x install hadolint
 
 ## 代码洞察
 
-合计: **13,858** 行代码（覆盖前 5 种语言、共 **196** 个文件）。
+合计: **14,519** 行代码（覆盖前 5 种语言、共 **198** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Haskell | 11,500 | 337 | 1,614 | 189 |
+| Haskell | 12,154 | 481 | 1,685 | 191 |
 | Svg | 749 | 0 | 0 | 1 |
-| Json | 658 | 0 | 0 | 1 |
-| Cabal | 359 | 2 | 22 | 1 |
+| Json | 663 | 0 | 0 | 1 |
+| Cabal | 361 | 2 | 22 | 1 |
 | Sass | 182 | 20 | 32 | 4 |
 
 ## OpenSSF Scorecard 评分
@@ -41,39 +41,40 @@ x install hadolint
 
 ## 发布
 
-- **最新版本**: `v2.15.1` (2026-07-31)
-- **最近提交**: 2026-10-19
-- **Release 含资产**: 6 个
+- **最新版本**: `v2.16.1` (2026-12-07)
+- **最近提交**: 2026-12-07
+- **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 12,567 · **Fork**: 520 · **开放 issue**: 698 · **贡献者**: 140
+- **Star**: 12,568 · **Fork**: 519 · **开放 issue**: 698 · **贡献者**: 149
 
 ## 累计统计
 
-- **发布数**: 83 · **已合并 PR**: 487 · **开放 PR**: 26 · **已关闭 issue**: 520 · **开放 issue**: 178 · **提交数**: 1442
+- **发布数**: 84 · **已合并 PR**: 506 · **开放 PR**: 12 · **已关闭 issue**: 529 · **开放 issue**: 169 · **提交数**: 1461
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 0 | 12 | 0 | 4 | 0 |
-| last60d | 2026-10-08 | 0 | 11 | 17 | 0 | 6 | 5 |
-| 90d | 2026-09-08 | 0 | 11 | 19 | 0 | 7 | 15 |
-| last180d | 2026-06-10 | 2 | 35 | 21 | 12 | 13 | 64 |
-| 360d | 2025-12-12 | 2 | 66 | 23 | 20 | 17 | 107 |
-| last720d | 2024-12-17 | 4 | 94 | 26 | 53 | 35 | 302 |
+| 30d | 2026-11-08 | 1 | 13 | 2 | 2 | 2 | 19 |
+| last60d | 2026-10-09 | 1 | 29 | 4 | 2 | 4 | 24 |
+| 90d | 2026-09-09 | 1 | 29 | 6 | 2 | 5 | 34 |
+| last180d | 2026-06-11 | 3 | 54 | 7 | 14 | 11 | 83 |
+| 360d | 2025-12-13 | 3 | 84 | 8 | 22 | 15 | 126 |
+| last720d | 2024-12-18 | 5 | 113 | 12 | 56 | 32 | 321 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.sha256](https://github.com/hadolint/hadolint/releases/download/v2.15.1/checksums.sha256) | 444 B | `other` |
-| [hadolint-linux-arm64](https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-linux-arm64) | 57.7 MiB | `native/linux/arm64` |
-| [hadolint-linux-x86_64](https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-linux-x86_64) | 53.1 MiB | `native/linux/x64` |
-| [hadolint-macos-arm64](https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-macos-arm64) | 97.9 MiB | `native/darwin/arm64` |
-| [hadolint-macos-x86_64](https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-macos-x86_64) | 22.3 MiB | `native/darwin/x64` |
-| [hadolint-windows-x86_64.exe](https://github.com/hadolint/hadolint/releases/download/v2.15.1/hadolint-windows-x86_64.exe) | 81.4 MiB | `native/win/x64` |
+| [checksums.sha256](https://github.com/hadolint/hadolint/releases/download/v2.16.1/checksums.sha256) | 536 B | `other` |
+| [hadolint-linux-arm64](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-arm64) | 58.7 MiB | `native/linux/arm64` |
+| [hadolint-linux-x86_64](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-x86_64) | 54.0 MiB | `native/linux/x64` |
+| [hadolint-macos-arm64](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-arm64) | 100.2 MiB | `native/darwin/arm64` |
+| [hadolint-macos-x86_64](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-x86_64) | 22.9 MiB | `native/darwin/x64` |
+| [hadolint-wasm32-wasi.wasm](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-wasm32-wasi.wasm) | 8.8 MiB | `other` |
+| [hadolint-windows-x86_64.exe](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-windows-x86_64.exe) | 83.4 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -84,4 +85,4 @@ hadolint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T06:48:45Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T10:10:50Z._
