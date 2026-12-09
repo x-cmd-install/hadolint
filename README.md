@@ -14,11 +14,11 @@ x install hadolint
 
 ## Code insight
 
-Total: **14,519** lines of code across **198** files in the top 5 languages.
+Total: **14,529** lines of code across **198** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 12,154 | 481 | 1,685 | 191 |
+| Haskell | 12,164 | 480 | 1,687 | 191 |
 | Svg | 749 | 0 | 0 | 1 |
 | Json | 663 | 0 | 0 | 1 |
 | Cabal | 361 | 2 | 22 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.16.1` (2026-12-07)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-08
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 12,568 · **Forks**: 519 · **Open issues**: 698 · **Contributors**: 149
+- **Stars**: 12,570 · **Forks**: 519 · **Open issues**: 698 · **Contributors**: 149
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 506 · **Open PRs**: 12 · **Closed issues**: 529 · **Open issues**: 169 · **Commits**: 1461
+- **Releases**: 84 · **Merged PRs**: 507 · **Open PRs**: 12 · **Closed issues**: 529 · **Open issues**: 169 · **Commits**: 1462
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 13 | 2 | 2 | 2 | 19 |
-| last60d | 2026-10-09 | 1 | 29 | 4 | 2 | 4 | 24 |
-| 90d | 2026-09-09 | 1 | 29 | 6 | 2 | 5 | 34 |
-| last180d | 2026-06-11 | 3 | 54 | 7 | 14 | 11 | 83 |
-| 360d | 2025-12-13 | 3 | 84 | 8 | 22 | 15 | 126 |
-| last720d | 2024-12-18 | 5 | 113 | 12 | 56 | 32 | 321 |
+| 30d | 2026-11-09 | 1 | 13 | 2 | 2 | 2 | 20 |
+| last60d | 2026-10-10 | 1 | 30 | 4 | 2 | 4 | 25 |
+| 90d | 2026-09-10 | 1 | 30 | 5 | 2 | 5 | 35 |
+| last180d | 2026-06-12 | 3 | 55 | 7 | 14 | 11 | 84 |
+| 360d | 2025-12-14 | 3 | 85 | 8 | 22 | 15 | 127 |
+| last720d | 2024-12-19 | 5 | 114 | 12 | 56 | 32 | 322 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for hadolint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:10:48Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T10:12:06Z._
