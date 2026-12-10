@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 536,
       "digest": "sha256:fe43e627601ede6299045ff5c46ad6576c9df85342b8af631bdd54817b55e846",
-      "download_count": 3211,
+      "download_count": 5337,
       "created_at": "2026-12-07T12:46:23Z",
       "updated_at": "2026-12-07T12:46:24Z",
       "browser_download_url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/checksums.sha256"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 61590440,
       "digest": "sha256:1456de767eff1cdd566a4a2f73d600f98d9f7af7e010212de98b40a02e02802e",
-      "download_count": 1987,
+      "download_count": 3831,
       "created_at": "2026-12-07T12:46:23Z",
       "updated_at": "2026-12-07T12:46:26Z",
       "browser_download_url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 56665608,
       "digest": "sha256:a61d39d96e6567f80066a978f37374116392ebae7024f1e09130eb1c96402244",
-      "download_count": 21458,
+      "download_count": 41090,
       "created_at": "2026-12-07T12:46:23Z",
       "updated_at": "2026-12-07T12:46:26Z",
       "browser_download_url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-x86_64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 105025288,
       "digest": "sha256:9c04539bd0eb6306b07bb42431013ddc2099f3d3e2363449df11709008d61712",
-      "download_count": 1622,
+      "download_count": 3132,
       "created_at": "2026-12-07T12:46:23Z",
       "updated_at": "2026-12-07T12:46:28Z",
       "browser_download_url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-arm64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 23960336,
       "digest": "sha256:a92fe0bfefe1d4aa5082c54ad051f1e9c8b5b21f0a9cfa475867ee1cd5882672",
-      "download_count": 303,
+      "download_count": 521,
       "created_at": "2026-12-07T12:46:23Z",
       "updated_at": "2026-12-07T12:46:25Z",
       "browser_download_url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-x86_64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 9276991,
       "digest": "sha256:29719f8037bed70a5c05f073b02838c5cebae3d911cdad4687078be0cfdabead",
-      "download_count": 10,
+      "download_count": 27,
       "created_at": "2026-12-07T12:46:23Z",
       "updated_at": "2026-12-07T12:46:24Z",
       "browser_download_url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-wasm32-wasi.wasm"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 87470592,
       "digest": "sha256:5a6143afe4def7cab2d0f7deb1038171ee16095c2a020df648fdb75d541301da",
-      "download_count": 1051,
+      "download_count": 1703,
       "created_at": "2026-12-07T12:46:23Z",
       "updated_at": "2026-12-07T12:46:28Z",
       "browser_download_url": "https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-windows-x86_64.exe"
