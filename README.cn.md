@@ -47,7 +47,7 @@ x install hadolint
 
 ## 流行度
 
-- **Star**: 12,574 · **Fork**: 519 · **开放 issue**: 698 · **贡献者**: 149
+- **Star**: 12,575 · **Fork**: 520 · **开放 issue**: 698 · **贡献者**: 148
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install hadolint
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 13 | 2 | 1 | 2 | 20 |
-| last60d | 2026-10-11 | 1 | 30 | 4 | 2 | 4 | 25 |
-| 90d | 2026-09-11 | 1 | 30 | 5 | 2 | 4 | 35 |
-| last180d | 2026-06-13 | 3 | 55 | 7 | 14 | 11 | 84 |
-| 360d | 2025-12-15 | 3 | 84 | 8 | 22 | 15 | 127 |
-| last720d | 2024-12-20 | 5 | 114 | 12 | 56 | 32 | 322 |
+| 30d | 2026-11-11 | 1 | 12 | 1 | 1 | 1 | 20 |
+| last60d | 2026-10-12 | 1 | 29 | 4 | 2 | 3 | 25 |
+| 90d | 2026-09-12 | 1 | 30 | 5 | 2 | 4 | 35 |
+| last180d | 2026-06-14 | 3 | 55 | 7 | 14 | 11 | 84 |
+| 360d | 2025-12-16 | 3 | 84 | 8 | 22 | 15 | 127 |
+| last720d | 2024-12-21 | 5 | 114 | 12 | 56 | 32 | 322 |
 
 ## Release 资产
 
@@ -76,16 +76,6 @@ x install hadolint
 | [hadolint-wasm32-wasi.wasm](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-wasm32-wasi.wasm) | 8.8 MiB | `other` |
 | [hadolint-windows-x86_64.exe](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-windows-x86_64.exe) | 83.4 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/hadolint) 上共有 **35** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**27** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.16.1` | ✅ latest |
-| Fedora rawhide | `2.15.1` | ⚠️ outdated |
-| Nix unstable | `2.15.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 hadolint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `hadolint` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +85,4 @@ hadolint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T13:30:32Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T14:01:50Z._
