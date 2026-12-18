@@ -14,11 +14,11 @@ x install hadolint
 
 ## Code insight
 
-Total: **14,529** lines of code across **198** files in the top 5 languages.
+Total: **14,400** lines of code across **198** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 12,164 | 480 | 1,687 | 191 |
+| Haskell | 12,035 | 480 | 1,691 | 191 |
 | Svg | 749 | 0 | 0 | 1 |
 | Json | 663 | 0 | 0 | 1 |
 | Cabal | 361 | 2 | 22 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.16.1` (2026-12-07)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-18
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 12,579 · **Forks**: 524 · **Open issues**: 698 · **Contributors**: 148
+- **Stars**: 12,581 · **Forks**: 524 · **Open issues**: 698 · **Contributors**: 148
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 507 · **Open PRs**: 16 · **Closed issues**: 529 · **Open issues**: 169 · **Commits**: 1462
+- **Releases**: 84 · **Merged PRs**: 508 · **Open PRs**: 16 · **Closed issues**: 529 · **Open issues**: 169 · **Commits**: 1463
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 11 | 5 | 1 | 1 | 20 |
-| last60d | 2026-10-18 | 1 | 17 | 7 | 2 | 2 | 20 |
-| 90d | 2026-09-18 | 1 | 30 | 9 | 2 | 4 | 35 |
-| last180d | 2026-06-20 | 3 | 53 | 11 | 12 | 11 | 79 |
-| 360d | 2025-12-22 | 3 | 83 | 12 | 22 | 15 | 127 |
-| last720d | 2024-12-27 | 5 | 114 | 16 | 56 | 32 | 322 |
+| 30d | 2026-11-18 | 1 | 12 | 5 | 1 | 1 | 21 |
+| last60d | 2026-10-19 | 1 | 18 | 7 | 2 | 2 | 21 |
+| 90d | 2026-09-19 | 1 | 31 | 9 | 2 | 4 | 36 |
+| last180d | 2026-06-21 | 3 | 54 | 11 | 12 | 11 | 80 |
+| 360d | 2025-12-23 | 3 | 84 | 11 | 22 | 15 | 128 |
+| last720d | 2024-12-28 | 5 | 115 | 16 | 56 | 32 | 323 |
 
 ## Release assets
 
@@ -76,6 +76,16 @@ Lowest-scoring checks:
 | [hadolint-wasm32-wasi.wasm](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-wasm32-wasi.wasm) | 8.8 MiB | `other` |
 | [hadolint-windows-x86_64.exe](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-windows-x86_64.exe) | 83.4 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **35** distros on [repology.org](https://repology.org/project/hadolint). **6** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.16.1` | ✅ latest |
+| Fedora rawhide | `2.15.1` | ⚠️ outdated |
+| Nix unstable | `2.15.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for hadolint lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hadolint` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +95,4 @@ Install metadata for hadolint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T04:59:09Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T04:22:48Z._
