@@ -14,14 +14,14 @@ x install hadolint
 
 ## Code insight
 
-Total: **14,400** lines of code across **198** files in the top 5 languages.
+Total: **14,634** lines of code across **200** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Haskell | 12,035 | 480 | 1,691 | 191 |
+| Haskell | 12,262 | 511 | 1,725 | 193 |
 | Svg | 749 | 0 | 0 | 1 |
-| Json | 663 | 0 | 0 | 1 |
-| Cabal | 361 | 2 | 22 | 1 |
+| Json | 668 | 0 | 0 | 1 |
+| Cabal | 363 | 2 | 22 | 1 |
 | Sass | 182 | 20 | 32 | 4 |
 
 ## OpenSSF Scorecard
@@ -41,50 +41,40 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.16.1` (2026-12-07)
+- **Latest**: `v2.17.0` (2026-12-18)
 - **Last commit**: 2026-12-18
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 12,581 · **Forks**: 524 · **Open issues**: 698 · **Contributors**: 148
+- **Stars**: 12,588 · **Forks**: 523 · **Open issues**: 698 · **Contributors**: 151
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 508 · **Open PRs**: 16 · **Closed issues**: 529 · **Open issues**: 169 · **Commits**: 1463
+- **Releases**: 85 · **Merged PRs**: 516 · **Open PRs**: 11 · **Closed issues**: 530 · **Open issues**: 168 · **Commits**: 1471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 12 | 5 | 1 | 1 | 21 |
-| last60d | 2026-10-19 | 1 | 18 | 7 | 2 | 2 | 21 |
-| 90d | 2026-09-19 | 1 | 31 | 9 | 2 | 4 | 36 |
-| last180d | 2026-06-21 | 3 | 54 | 11 | 12 | 11 | 80 |
-| 360d | 2025-12-23 | 3 | 84 | 11 | 22 | 15 | 128 |
-| last720d | 2024-12-28 | 5 | 115 | 16 | 56 | 32 | 323 |
+| 30d | 2026-11-19 | 2 | 17 | 2 | 0 | 1 | 29 |
+| last60d | 2026-10-20 | 2 | 25 | 3 | 2 | 2 | 29 |
+| 90d | 2026-09-20 | 2 | 39 | 4 | 2 | 4 | 44 |
+| last180d | 2026-06-22 | 4 | 60 | 6 | 12 | 11 | 88 |
+| 360d | 2025-12-24 | 4 | 92 | 6 | 22 | 15 | 136 |
+| last720d | 2024-12-29 | 6 | 123 | 11 | 56 | 32 | 331 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.sha256](https://github.com/hadolint/hadolint/releases/download/v2.16.1/checksums.sha256) | 536 B | `other` |
-| [hadolint-linux-arm64](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-arm64) | 58.7 MiB | `native/linux/arm64` |
-| [hadolint-linux-x86_64](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-linux-x86_64) | 54.0 MiB | `native/linux/x64` |
-| [hadolint-macos-arm64](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-arm64) | 100.2 MiB | `native/darwin/arm64` |
-| [hadolint-macos-x86_64](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-macos-x86_64) | 22.9 MiB | `native/darwin/x64` |
-| [hadolint-wasm32-wasi.wasm](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-wasm32-wasi.wasm) | 8.8 MiB | `other` |
-| [hadolint-windows-x86_64.exe](https://github.com/hadolint/hadolint/releases/download/v2.16.1/hadolint-windows-x86_64.exe) | 83.4 MiB | `native/win/x64` |
-
-## Distribution status
-
-Reported by **35** distros on [repology.org](https://repology.org/project/hadolint). **6** are ✅ on the latest upstream release, **26** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.16.1` | ✅ latest |
-| Fedora rawhide | `2.15.1` | ⚠️ outdated |
-| Nix unstable | `2.15.1` | ⚠️ outdated |
+| [checksums.sha256](https://github.com/hadolint/hadolint/releases/download/v2.17.0/checksums.sha256) | 536 B | `other` |
+| [hadolint-linux-arm64](https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-arm64) | 53.3 MiB | `native/linux/arm64` |
+| [hadolint-linux-x86_64](https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-x86_64) | 49.1 MiB | `native/linux/x64` |
+| [hadolint-macos-arm64](https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-macos-arm64) | 91.3 MiB | `native/darwin/arm64` |
+| [hadolint-macos-x86_64](https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-macos-x86_64) | 22.7 MiB | `native/darwin/x64` |
+| [hadolint-wasm32-wasi.wasm](https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-wasm32-wasi.wasm) | 8.8 MiB | `other` |
+| [hadolint-windows-x86_64.exe](https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-windows-x86_64.exe) | 76.2 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -95,4 +85,4 @@ Install metadata for hadolint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T04:22:48Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:17:45Z._
