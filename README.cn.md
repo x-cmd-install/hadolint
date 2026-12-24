@@ -47,22 +47,22 @@ x install hadolint
 
 ## 流行度
 
-- **Star**: 12,600 · **Fork**: 522 · **开放 issue**: 699 · **贡献者**: 151
+- **Star**: 12,601 · **Fork**: 523 · **开放 issue**: 700 · **贡献者**: 151
 
 ## 累计统计
 
-- **发布数**: 85 · **已合并 PR**: 516 · **开放 PR**: 13 · **已关闭 issue**: 530 · **开放 issue**: 169 · **提交数**: 1471
+- **发布数**: 85 · **已合并 PR**: 516 · **开放 PR**: 14 · **已关闭 issue**: 530 · **开放 issue**: 170 · **提交数**: 1471
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 17 | 4 | 0 | 1 | 29 |
-| last60d | 2026-10-24 | 2 | 25 | 5 | 2 | 3 | 29 |
-| 90d | 2026-09-24 | 2 | 39 | 6 | 2 | 5 | 43 |
-| last180d | 2026-06-26 | 4 | 60 | 8 | 12 | 12 | 87 |
-| 360d | 2025-12-28 | 4 | 92 | 8 | 22 | 16 | 136 |
-| last720d | 2025-01-02 | 6 | 123 | 13 | 56 | 33 | 331 |
+| 30d | 2026-11-24 | 2 | 17 | 5 | 0 | 2 | 29 |
+| last60d | 2026-10-25 | 2 | 25 | 6 | 2 | 4 | 29 |
+| 90d | 2026-09-25 | 2 | 39 | 7 | 2 | 6 | 43 |
+| last180d | 2026-06-27 | 4 | 60 | 9 | 12 | 13 | 87 |
+| 360d | 2025-12-29 | 4 | 92 | 9 | 22 | 17 | 136 |
+| last720d | 2025-01-03 | 6 | 123 | 14 | 55 | 34 | 331 |
 
 ## Release 资产
 
@@ -76,16 +76,6 @@ x install hadolint
 | [hadolint-wasm32-wasi.wasm](https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-wasm32-wasi.wasm) | 8.8 MiB | `other` |
 | [hadolint-windows-x86_64.exe](https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-windows-x86_64.exe) | 76.2 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/hadolint) 上共有 **35** 个发行版报告此项目。**5** 个 ✅ 已是最新上游版本，**27** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.17.0` | ✅ latest |
-| Fedora rawhide | `2.15.1` | ⚠️ outdated |
-| Nix unstable | `2.15.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 hadolint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `hadolint` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -95,4 +85,4 @@ hadolint 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T05:08:09Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T05:15:13Z._

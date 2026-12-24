@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,600 · **Forks**: 522 · **Open issues**: 699 · **Contributors**: 151
+- **Stars**: 12,601 · **Forks**: 523 · **Open issues**: 700 · **Contributors**: 151
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 516 · **Open PRs**: 13 · **Closed issues**: 530 · **Open issues**: 169 · **Commits**: 1471
+- **Releases**: 85 · **Merged PRs**: 516 · **Open PRs**: 14 · **Closed issues**: 530 · **Open issues**: 170 · **Commits**: 1471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 2 | 17 | 4 | 0 | 1 | 29 |
-| last60d | 2026-10-24 | 2 | 25 | 5 | 2 | 3 | 29 |
-| 90d | 2026-09-24 | 2 | 39 | 6 | 2 | 5 | 43 |
-| last180d | 2026-06-26 | 4 | 60 | 8 | 12 | 12 | 87 |
-| 360d | 2025-12-28 | 4 | 92 | 8 | 22 | 16 | 136 |
-| last720d | 2025-01-02 | 6 | 123 | 13 | 56 | 33 | 331 |
+| 30d | 2026-11-24 | 2 | 17 | 5 | 0 | 2 | 29 |
+| last60d | 2026-10-25 | 2 | 25 | 6 | 2 | 4 | 29 |
+| 90d | 2026-09-25 | 2 | 39 | 7 | 2 | 6 | 43 |
+| last180d | 2026-06-27 | 4 | 60 | 9 | 12 | 13 | 87 |
+| 360d | 2025-12-29 | 4 | 92 | 9 | 22 | 17 | 136 |
+| last720d | 2025-01-03 | 6 | 123 | 14 | 55 | 34 | 331 |
 
 ## Release assets
 
@@ -76,16 +76,6 @@ Lowest-scoring checks:
 | [hadolint-wasm32-wasi.wasm](https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-wasm32-wasi.wasm) | 8.8 MiB | `other` |
 | [hadolint-windows-x86_64.exe](https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-windows-x86_64.exe) | 76.2 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **35** distros on [repology.org](https://repology.org/project/hadolint). **5** are ✅ on the latest upstream release, **27** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.17.0` | ✅ latest |
-| Fedora rawhide | `2.15.1` | ⚠️ outdated |
-| Nix unstable | `2.15.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for hadolint lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `hadolint` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -95,4 +85,4 @@ Install metadata for hadolint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:08:09Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:15:12Z._
