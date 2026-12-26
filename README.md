@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,601 · **Forks**: 523 · **Open issues**: 700 · **Contributors**: 151
+- **Stars**: 12,606 · **Forks**: 525 · **Open issues**: 700 · **Contributors**: 151
 
 ## Totals (cumulative)
 
-- **Releases**: 85 · **Merged PRs**: 516 · **Open PRs**: 14 · **Closed issues**: 530 · **Open issues**: 170 · **Commits**: 1471
+- **Releases**: 85 · **Merged PRs**: 516 · **Open PRs**: 16 · **Closed issues**: 530 · **Open issues**: 170 · **Commits**: 1471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 17 | 5 | 0 | 2 | 29 |
-| last60d | 2026-10-25 | 2 | 25 | 6 | 2 | 4 | 29 |
-| 90d | 2026-09-25 | 2 | 39 | 7 | 2 | 6 | 43 |
-| last180d | 2026-06-27 | 4 | 60 | 9 | 12 | 13 | 87 |
-| 360d | 2025-12-29 | 4 | 92 | 9 | 22 | 17 | 136 |
-| last720d | 2025-01-03 | 6 | 123 | 14 | 55 | 34 | 331 |
+| 30d | 2026-11-26 | 2 | 16 | 7 | 0 | 2 | 29 |
+| last60d | 2026-10-27 | 2 | 24 | 8 | 2 | 4 | 29 |
+| 90d | 2026-09-27 | 2 | 39 | 9 | 2 | 6 | 43 |
+| last180d | 2026-06-29 | 4 | 59 | 11 | 12 | 13 | 87 |
+| 360d | 2025-12-31 | 4 | 92 | 11 | 21 | 17 | 136 |
+| last720d | 2025-01-05 | 6 | 123 | 16 | 55 | 34 | 331 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for hadolint lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:15:12Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T04:57:15Z._
